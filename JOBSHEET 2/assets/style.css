@@ -1,0 +1,108 @@
+/* Layout dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+header {
+    background-color: #1d5b8a;
+    color: white;
+    padding: 20px;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    flex-wrap: wrap; /* Mengatur menu agar pindah baris saat layar sempit */
+    gap: 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Grid Statistik 4 Kolom */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Styling Tabel */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 15px;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: #1d5b8a;
+    color: white;
+}
+
+/* Base Style Tombol */
+.btn {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    text-decoration: none;
+    border-radius: 3px;
+    color: white;
+    margin-right: 3px;
+}
+
+/* Pewarnaan Tombol Berdasarkan Makna Class (Bukan Posisi) */
+.btn-edit {
+    background-color: #f0ad4e; /* Oranye */
+}
+
+.btn-detail {
+    background-color: #17a2b8; /* Biru Cyan */
+}
+
+.btn-delete {
+    background-color: #d9534f; /* Merah */
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Footer di Paling Bawah */
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
