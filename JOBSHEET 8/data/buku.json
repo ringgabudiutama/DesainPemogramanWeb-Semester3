@@ -1,0 +1,26 @@
+[
+    {
+        "judul": "Laskar Pelangi",
+        "pengarang": "Andrea Hirata",
+        "tahun": 2005,
+        "isbn": "9789793062792",
+        "stok": 3,
+        "kategori": "Fiksi"
+    },
+    {
+        "judul": "Bumi Manusia",
+        "pengarang": "Pramoedya Ananta Toer",
+        "tahun": 1980,
+        "isbn": "9789799731234",
+        "stok": 2,
+        "kategori": "Sejarah"
+    },
+    {
+        "judul": "Filosofi Teras",
+        "pengarang": "Henry Manampiring",
+        "tahun": 2018,
+        "isbn": "",
+        "stok": 5,
+        "kategori": "Pengembangan Diri"
+    }
+]

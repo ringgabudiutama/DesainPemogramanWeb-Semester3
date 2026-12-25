@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Anggota - SIMPUS-Mini</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>SIMPUS-Mini</h1>
+        <button type="button" id="nav-toggle-btn" class="nav-toggle-label" aria-label="Menu">&#9776;</button>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../buku/list.html">Daftar Buku</a></li>
+                <li><a href="list.html">Daftar Anggota</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Daftar Anggota</h2>
+
+        <div class="search-box">
+            <label for="search-input">Cari Nama Anggota:</label>
+            <input type="text" id="search-input" placeholder="Ketik nama anggota...">
+        </div>
+
+        <!-- Tombol Tambah Anggota & Counter -->
+        <div class="action-header">
+            <a href="tambah.html" class="btn-tambah">+ Tambah Anggota</a>
+            <p id="table-counter"></p>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama Anggota</th>
+                        <th>No. Anggota</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ahmad Subagyo</td>
+                        <td>ANG-001</td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Siti Nurhaliza</td>
+                        <td>ANG-002</td>
+                        <td>
+                            <button type="button">Edit</button>
+                            <button type="button" class="btn-hapus">Hapus</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="../assets/js/app.js"></script>
+</body>
+</html>

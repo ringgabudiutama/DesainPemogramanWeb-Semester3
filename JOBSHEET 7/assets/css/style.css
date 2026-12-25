@@ -1,0 +1,318 @@
+/* ==========================================================================
+   1. BASE STYLES - DEFAULT MOBILE (Layar HP < 480px)
+   ========================================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #1d5b8a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* Tombol Hamburger Menu (Jobsheet 7: tombol biasa + JS toggle,
+   menggantikan checkbox hack sejak header.php dirender PHP) */
+.nav-toggle-label {
+    display: block;
+    font-size: 1.6rem;
+    color: #fff;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Di Mobile: Navigasi DISEMBUNYIKAN secara default */
+header nav {
+    display: none;
+    width: 100%;
+    order: 3;
+    margin-top: 1rem;
+}
+
+/* Kelas .nav-open ditambahkan/dihapus lewat JS (assets/js/app.js) saat
+   tombol hamburger diklik */
+header nav.nav-open {
+    display: block;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+    max-width: 100%;
+    margin: 0 auto;
+    width: 100%;
+    flex: 1;
+    box-sizing: border-box;
+}
+
+/* Di Mobile: Kartu Statistik 1 KOLOM menumpuk ke bawah */
+main section:nth-of-type(2) .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 10px 0 0 0;
+    color: #1d5b8a;
+}
+
+/* Responsif Tabel & Blok Kode */
+.table-responsive,
+.code-block {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.code-block {
+    background-color: #272822;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: monospace;
+    white-space: pre;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.data-table th {
+    background-color: #1d5b8a;
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    text-decoration: none;
+    border-radius: 3px;
+    color: white;
+    margin-right: 3px;
+}
+
+.btn-edit { background-color: #f0ad4e; }
+.btn-detail { background-color: #17a2b8; }
+.btn-delete { background-color: #d9534f; }
+
+form input, form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   2. MEDIA QUERY - TABLET (min-width: 480px)
+   ========================================================================== */
+@media (min-width: 480px) {
+    main section:nth-of-type(2) .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    form input, form select {
+        max-width: 400px;
+    }
+}
+
+/* ==========================================================================
+   3. MEDIA QUERY - DESKTOP (min-width: 768px)
+   ========================================================================== */
+@media (min-width: 768px) {
+    .nav-toggle-label {
+        display: none;
+    }
+
+    header nav {
+        display: block;
+        width: auto;
+        order: initial;
+        margin-top: 0;
+    }
+
+    header nav ul {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    main section:nth-of-type(2) .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main {
+        max-width: 1200px;
+    }
+}
+
+/* ==========================================================================
+   4. MEDIA QUERY - ULTRAWIDE MONITOR (min-width: 1400px)
+   ========================================================================== */
+@media (min-width: 1400px) {
+    main {
+        max-width: 1400px;
+    }
+}
+
+/* ==========================================================================
+   5. JOBSHEET 6 - Kolom Pencarian, Loading Indicator, Tombol Dinamis,
+      Tombol Muat Ulang, Pesan Error Validasi
+   ========================================================================== */
+.search-box {
+    margin-top: 15px;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+#loading-indicator {
+    margin-top: 10px;
+    font-style: italic;
+    color: #1d5b8a;
+}
+
+/* Tombol Edit/Hapus yang dibuat dinamis oleh buku.js/anggota.js
+   berupa elemen <button>, jadi diberi gaya terpisah dari .btn (anchor) */
+.data-table td button {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    border: none;
+    border-radius: 3px;
+    color: white;
+    margin-right: 3px;
+    cursor: pointer;
+    background-color: #f0ad4e; /* dipakai tombol Edit, senada dengan .btn-edit */
+}
+
+.data-table td button.btn-hapus {
+    background-color: #d9534f; /* senada dengan .btn-delete */
+}
+
+.data-table td button:hover {
+    opacity: 0.9;
+}
+
+.btn-reload {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 3px;
+    background-color: #1d5b8a;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-reload:hover {
+    opacity: 0.9;
+}
+
+.pesan-error {
+    display: block;
+    color: #d9534f;
+    font-size: 12px;
+    margin: -6px 0 10px 0;
+}
+
+input.input-error {
+    border: 1px solid #d9534f;
+}
+
+/* ==========================================================================
+   6. JOBSHEET 7 - Flash Message
+   ========================================================================== */
+.flash {
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.flash-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.flash-error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
