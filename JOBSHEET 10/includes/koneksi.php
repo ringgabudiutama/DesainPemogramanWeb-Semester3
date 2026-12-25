@@ -5,7 +5,7 @@ $host = 'localhost';
 $port = '5432';
 $db   = 'simpus_mini';
 $user = 'postgres';
-$pass = 'Ringga27';
+$pass = '';
 
 try {
     $pdo = new PDO("pgsql:host=$host;port=$port;dbname=$db", $user, $pass);
